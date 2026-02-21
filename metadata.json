@@ -1,0 +1,5 @@
+{
+  "name": "StickerGen AI",
+  "description": "Generate custom stickers using AI with various styles, manage collections, and download packs.",
+  "requestFramePermissions": []
+}
